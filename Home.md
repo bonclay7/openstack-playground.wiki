@@ -32,7 +32,6 @@ Disk /dev/sdb: 299.9 GB, 299881201664 bytes
 	<li>OpenStack Object Storage : <strong>swift</strong></li>
 </ul>
 Je rappelle toutefois que ce travail est ma synthèse et compréhension personnelle du gros travail de la communauté OpenStack dont la documentation officille est disponible <a href="http://docs.openstack.org/juno/install-guide/install/apt/content/ch_preface.html" title="ici" target="_blank">ici</a>
-<img class="aligncenter" alt="let's play" src="http://www.desiglitters.com/wp-content/uploads/2012/08/Lets-play.gif" />
 
 <h2><a id="getting_started">Préparation de l'environnement</a></h2>
 <p>Il est nécéssaire d'avoir une connectivité internet (pour le téléchargement des paquets) et une interface réseau dédiée aux instances.</p>
