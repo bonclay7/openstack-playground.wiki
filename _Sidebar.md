@@ -1,3 +1,4 @@
-* [Setting up env](Home)  
-* [Keystone](Keystone)  
-* [Glance](Glance)  
+* [Setting up env](Home)
+* [Legacy components] (Legacy) 
+  * [Keystone](Keystone)  
+  * [Glance](Glance)  
