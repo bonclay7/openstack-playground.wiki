@@ -190,17 +190,23 @@ rabbit_host = localhost
 rabbit_password = RABBIT_PASSWORD
 heat_metadata_server_url = http://server95.infra.opensteak.fr:8000
 heat_waitcondition_server_url = http://server95.infra.opensteak.fr:8000/v1/waitcondition
-
 [keystone_authtoken]
 auth_uri = http://server95.infra.opensteak.fr:5000/v2.0
 identity_uri = http://server95.infra.opensteak.fr:35357
 admin_tenant_name = service
 admin_user = heat
 admin_password = B1ng0!45
-
 [ec2authtoken]
 auth_uri = http://server95.infra.opensteak.fr:5000/v2.0
-
 [database]
 connection = mysql://heat:B1ng0!45@localhost/heat
+</code></pre>
+
+Populate database
+<pre><code>
+# su -s /bin/sh -c "heat-manage db_sync" heat
+# service heat-api restart
+# service heat-api-cfn restart
+# service heat-engine restart
+# rm -f /var/lib/heat/heat.sqlite #if you don't use SQLite
 </code></pre>
